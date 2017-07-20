@@ -72,16 +72,17 @@ The overall milestones of first usable build, core features, and polish are just
 * individual app
 
 #### Week 5
-* Use Firebase to create login information
+* use Firebase to create login information
 * create the tab bar controller
-* make mapView with all boba places
-* begin integrating feed feature (similar to what we did in makestagram)
-* Continue integrating feed feature (including creating the features that will enable users to upload photos and post photos/ratings/reviews), create search feature, create map feature integrating Google Maps API (if we have time)
-
+* make mapView with all boba places (Google Maps API), work on search feature
+* begin integrating profile/feed feature (similar to what we did in makestagram)
 
 #### Week 6
-_submitting to the App Store_
+* continue integrating feed feature
+* finish integrating profile/feed feature
+* postView to upload photos and post photos/recommendations/reviews
 
+#### Week 7
 #### Week 8 
 * work on app icons, making the tag names, and the details (screenshots), description
 * Work on UI design (making photos in photoshop), make icons for the tab bar
