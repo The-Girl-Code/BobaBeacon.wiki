@@ -49,6 +49,7 @@ We want our app to look like a mix of instagram and yelp, specifically for boba.
 * MapViewController
   * MapView: map with pins on each boba place with a search bar at the top
   * ListView: list of all boba places with a search bar at the top
+  * PlaceView: boba place + its address (not in MVP: feed of all its reviews, recommendations, photos)
 * PostViewController
   * PostView: bobaPlace search bar to tag a place, add review, recommendation, photo (don't have to add all three)
 * FeedViewController
@@ -67,26 +68,23 @@ We want our app to look like a mix of instagram and yelp, specifically for boba.
 ### MVP Milestones
 The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!
 
-#### Week 1
-_planing your app_
-* -individual app-
-
-#### Week 2
-_finishing a usable build_
-* -individual app more or less done, but can use other free time within next couple of weeks-
-
-#### Week 3
-* Use Firebase to create login information, create the tab bar controller, begin integrating feed feature (similar to what we did in makestagram)
-
-#### Week 4
-* Continue integrating feed feature (including creating the features that will enable users to upload photos and post photos/ratings/reviews), create search feature, create map feature integrating Google Maps API (if we have time)
+#### Week 1, 2, 3, 4
+* individual app
 
 #### Week 5
-_starting the polish_
-* Work on UI design (making photos in photoshop), make icons for the tab bar
+* Use Firebase to create login information
+* create the tab bar controller
+* make mapView with all boba places
+* begin integrating feed feature (similar to what we did in makestagram)
+* Continue integrating feed feature (including creating the features that will enable users to upload photos and post photos/ratings/reviews), create search feature, create map feature integrating Google Maps API (if we have time)
+
 
 #### Week 6
 _submitting to the App Store_
+
+#### Week 8 
 * work on app icons, making the tag names, and the details (screenshots), description
+* Work on UI design (making photos in photoshop), make icons for the tab bar
+
 
 [Back to top ^](#)
