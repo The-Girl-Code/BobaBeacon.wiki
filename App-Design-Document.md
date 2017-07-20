@@ -36,20 +36,26 @@ We want our app to look like a mix of instagram and yelp, specifically for boba.
 ### Technical
 
 #### Screens
-* Feed screen (Boba Bubble) - shows you a feed of pictures of boba that your friends took (similar to the feed page on instagram).
-Map/Search screen -  Shows map of boba places and a search bar at top of map
-Post screen - Opened by a plus button on the top right of the feed screen. Looks like the screen when you want to upload a photo to instagram. Once you’ve uploaded photo, it asks you to write a caption, tag the location and write a review or give the place a rating (review is optional).  
+* Map/Search screen -  Shows map of boba places and search bar at top of map, can switch to a list view with search bar at the top
+* Post screen - Looks like the screen when you want to upload a photo to Instagram. You first tag the location (from list of our bobaPlaces from database). You can choose to write a review, recommendation, or upload a pic (or all three).
+* Feed screen (Boba Bubble) - shows you a feed of pictures, reviews, recommendations of boba from all the posts/bobaPlaces users have gone to (similar to the feed page on instagram).
+* Profile screen - feed of all pics, reviews, recommendations a user has made
+
 
 #### External services
 *  Boba Places Database, Google Maps API (if we decide to have a map), Firebase, CocoaPods, Eureka?
 
 #### Views, View Controllers, and other Classes
-* Views
-  * Feed View, Map View, Search View, Profile View, Post View
-* View Controllers
-  * FeedViewController, MapViewController, SearchViewController, ProfileViewController, PostViewController
-* Other Classes
-  * Feed Services, Map Services, Search Services, Profile Services
+* MapViewController
+  * MapView: map with pins on each boba place with a search bar at the top
+  * ListView: list of all boba places with a search bar at the top
+* PostViewController
+  * PostView: bobaPlace search bar to tag a place, add review, recommendation, photo (don't have to add all three)
+* FeedViewController
+  * FeedView: feed of all reviews, recommendations, photos of all users
+* ProfileViewController
+  * ProfileView: all reviews, recommendations, photos of the user
+  * SettingsView: change username, log out
 
 #### Data models
 * Firebase
