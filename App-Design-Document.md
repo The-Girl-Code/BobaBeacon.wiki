@@ -69,23 +69,27 @@ We want our app to look like a mix of instagram and yelp, specifically for boba.
 The overall milestones of first usable build, core features, and polish are just suggestions, plan to finish earlier if possible. The last 20% of work tends to take about as much time as the first 80% so do not slack off on your milestones!
 
 #### Week 1, 2, 3, 4
-* individual app
+* tutorials: individual app
 
 #### Week 5
-* use Firebase to create login information
+* use Firebase to create login 
 * create the tab bar controller
 * make mapView with all boba places (Google Maps API), work on search feature
 * begin integrating profile/feed feature (similar to what we did in makestagram)
 
 #### Week 6
-* continue integrating feed feature
-* finish integrating profile/feed feature
+* finish integrating feed feature
+* finish integrating profile (settings, feed, settings)
 * postView to upload photos and post photos/recommendations/reviews
 
 #### Week 7
+* finish map/list and search
+* finish postView
+
 #### Week 8 
 * work on app icons, making the tag names, and the details (screenshots), description
-* Work on UI design (making photos in photoshop), make icons for the tab bar
+* work on UI design (making photos in photoshop), make icons for the tab bar
+
 
 
 [Back to top ^](#)
